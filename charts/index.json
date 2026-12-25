@@ -1,0 +1,838 @@
+{
+ "levels": [
+  {
+   "id": 1,
+   "chapter": 1,
+   "song": "tutorial_breeze",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_001.json",
+   "audio": "res://assets/music/tutorial_breeze.ogg",
+   "name": "Tutorial Breeze",
+   "bpm": 100.0
+  },
+  {
+   "id": 2,
+   "chapter": 1,
+   "song": "tutorial_breeze",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_002.json",
+   "audio": "res://assets/music/tutorial_breeze.ogg",
+   "name": "Tutorial Breeze",
+   "bpm": 100.0
+  },
+  {
+   "id": 3,
+   "chapter": 1,
+   "song": "tutorial_breeze",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_003.json",
+   "audio": "res://assets/music/tutorial_breeze.ogg",
+   "name": "Tutorial Breeze",
+   "bpm": 100.0
+  },
+  {
+   "id": 4,
+   "chapter": 1,
+   "song": "tutorial_breeze",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_004.json",
+   "audio": "res://assets/music/tutorial_breeze.ogg",
+   "name": "Tutorial Breeze",
+   "bpm": 100.0
+  },
+  {
+   "id": 5,
+   "chapter": 1,
+   "song": "chipscape",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_005.json",
+   "audio": "res://assets/music/chipscape.ogg",
+   "name": "Chipscape",
+   "bpm": 178.21
+  },
+  {
+   "id": 6,
+   "chapter": 1,
+   "song": "chipscape",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_006.json",
+   "audio": "res://assets/music/chipscape.ogg",
+   "name": "Chipscape",
+   "bpm": 178.21
+  },
+  {
+   "id": 7,
+   "chapter": 1,
+   "song": "chipscape",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_007.json",
+   "audio": "res://assets/music/chipscape.ogg",
+   "name": "Chipscape",
+   "bpm": 178.21
+  },
+  {
+   "id": 8,
+   "chapter": 1,
+   "song": "chipscape",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_008.json",
+   "audio": "res://assets/music/chipscape.ogg",
+   "name": "Chipscape",
+   "bpm": 178.21
+  },
+  {
+   "id": 9,
+   "chapter": 1,
+   "song": "strut",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_009.json",
+   "audio": "res://assets/music/strut.ogg",
+   "name": "Strut",
+   "bpm": 103.36
+  },
+  {
+   "id": 10,
+   "chapter": 1,
+   "song": "strut",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_010.json",
+   "audio": "res://assets/music/strut.ogg",
+   "name": "Strut",
+   "bpm": 103.36
+  },
+  {
+   "id": 11,
+   "chapter": 2,
+   "song": "strut",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_011.json",
+   "audio": "res://assets/music/strut.ogg",
+   "name": "Strut",
+   "bpm": 103.36
+  },
+  {
+   "id": 12,
+   "chapter": 2,
+   "song": "strut",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_012.json",
+   "audio": "res://assets/music/strut.ogg",
+   "name": "Strut",
+   "bpm": 103.36
+  },
+  {
+   "id": 13,
+   "chapter": 2,
+   "song": "pixel_parade",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_013.json",
+   "audio": "res://assets/music/pixel_parade.ogg",
+   "name": "Pixel Parade",
+   "bpm": 120.0
+  },
+  {
+   "id": 14,
+   "chapter": 2,
+   "song": "pixel_parade",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_014.json",
+   "audio": "res://assets/music/pixel_parade.ogg",
+   "name": "Pixel Parade",
+   "bpm": 120.0
+  },
+  {
+   "id": 15,
+   "chapter": 2,
+   "song": "pixel_parade",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_015.json",
+   "audio": "res://assets/music/pixel_parade.ogg",
+   "name": "Pixel Parade",
+   "bpm": 120.0
+  },
+  {
+   "id": 16,
+   "chapter": 2,
+   "song": "pixel_parade",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_016.json",
+   "audio": "res://assets/music/pixel_parade.ogg",
+   "name": "Pixel Parade",
+   "bpm": 120.0
+  },
+  {
+   "id": 17,
+   "chapter": 2,
+   "song": "we_are_prophet",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_017.json",
+   "audio": "res://assets/music/we_are_prophet.ogg",
+   "name": "We Are Prophet",
+   "bpm": 166.71
+  },
+  {
+   "id": 18,
+   "chapter": 2,
+   "song": "we_are_prophet",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_018.json",
+   "audio": "res://assets/music/we_are_prophet.ogg",
+   "name": "We Are Prophet",
+   "bpm": 166.71
+  },
+  {
+   "id": 19,
+   "chapter": 2,
+   "song": "we_are_prophet",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_019.json",
+   "audio": "res://assets/music/we_are_prophet.ogg",
+   "name": "We Are Prophet",
+   "bpm": 166.71
+  },
+  {
+   "id": 20,
+   "chapter": 2,
+   "song": "we_are_prophet",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_020.json",
+   "audio": "res://assets/music/we_are_prophet.ogg",
+   "name": "We Are Prophet",
+   "bpm": 166.71
+  },
+  {
+   "id": 21,
+   "chapter": 3,
+   "song": "society_in_ruins",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_021.json",
+   "audio": "res://assets/music/society_in_ruins.ogg",
+   "name": "Society in Ruins",
+   "bpm": 95.7
+  },
+  {
+   "id": 22,
+   "chapter": 3,
+   "song": "society_in_ruins",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_022.json",
+   "audio": "res://assets/music/society_in_ruins.ogg",
+   "name": "Society in Ruins",
+   "bpm": 95.7
+  },
+  {
+   "id": 23,
+   "chapter": 3,
+   "song": "society_in_ruins",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_023.json",
+   "audio": "res://assets/music/society_in_ruins.ogg",
+   "name": "Society in Ruins",
+   "bpm": 95.7
+  },
+  {
+   "id": 24,
+   "chapter": 3,
+   "song": "society_in_ruins",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_024.json",
+   "audio": "res://assets/music/society_in_ruins.ogg",
+   "name": "Society in Ruins",
+   "bpm": 95.7
+  },
+  {
+   "id": 25,
+   "chapter": 3,
+   "song": "your_call",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_025.json",
+   "audio": "res://assets/music/your_call.ogg",
+   "name": "Your Call",
+   "bpm": 120.0
+  },
+  {
+   "id": 26,
+   "chapter": 3,
+   "song": "your_call",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_026.json",
+   "audio": "res://assets/music/your_call.ogg",
+   "name": "Your Call",
+   "bpm": 120.0
+  },
+  {
+   "id": 27,
+   "chapter": 3,
+   "song": "your_call",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_027.json",
+   "audio": "res://assets/music/your_call.ogg",
+   "name": "Your Call",
+   "bpm": 120.0
+  },
+  {
+   "id": 28,
+   "chapter": 3,
+   "song": "your_call",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_028.json",
+   "audio": "res://assets/music/your_call.ogg",
+   "name": "Your Call",
+   "bpm": 120.0
+  },
+  {
+   "id": 29,
+   "chapter": 3,
+   "song": "neon_noodle",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_029.json",
+   "audio": "res://assets/music/neon_noodle.ogg",
+   "name": "Neon Noodle",
+   "bpm": 128.0
+  },
+  {
+   "id": 30,
+   "chapter": 3,
+   "song": "neon_noodle",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_030.json",
+   "audio": "res://assets/music/neon_noodle.ogg",
+   "name": "Neon Noodle",
+   "bpm": 128.0
+  },
+  {
+   "id": 31,
+   "chapter": 4,
+   "song": "neon_noodle",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_031.json",
+   "audio": "res://assets/music/neon_noodle.ogg",
+   "name": "Neon Noodle",
+   "bpm": 128.0
+  },
+  {
+   "id": 32,
+   "chapter": 4,
+   "song": "neon_noodle",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_032.json",
+   "audio": "res://assets/music/neon_noodle.ogg",
+   "name": "Neon Noodle",
+   "bpm": 128.0
+  },
+  {
+   "id": 33,
+   "chapter": 4,
+   "song": "dentaneosuchus_hunt",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_033.json",
+   "audio": "res://assets/music/dentaneosuchus_hunt.ogg",
+   "name": "Dentaneosuchus Hunt",
+   "bpm": 114.0
+  },
+  {
+   "id": 34,
+   "chapter": 4,
+   "song": "dentaneosuchus_hunt",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_034.json",
+   "audio": "res://assets/music/dentaneosuchus_hunt.ogg",
+   "name": "Dentaneosuchus Hunt",
+   "bpm": 114.0
+  },
+  {
+   "id": 35,
+   "chapter": 4,
+   "song": "dentaneosuchus_hunt",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_035.json",
+   "audio": "res://assets/music/dentaneosuchus_hunt.ogg",
+   "name": "Dentaneosuchus Hunt",
+   "bpm": 114.0
+  },
+  {
+   "id": 36,
+   "chapter": 4,
+   "song": "dentaneosuchus_hunt",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_036.json",
+   "audio": "res://assets/music/dentaneosuchus_hunt.ogg",
+   "name": "Dentaneosuchus Hunt",
+   "bpm": 114.0
+  },
+  {
+   "id": 37,
+   "chapter": 4,
+   "song": "bumbly_march",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_037.json",
+   "audio": "res://assets/music/bumbly_march.ogg",
+   "name": "Bumbly March",
+   "bpm": 120.0
+  },
+  {
+   "id": 38,
+   "chapter": 4,
+   "song": "bumbly_march",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_038.json",
+   "audio": "res://assets/music/bumbly_march.ogg",
+   "name": "Bumbly March",
+   "bpm": 120.0
+  },
+  {
+   "id": 39,
+   "chapter": 4,
+   "song": "bumbly_march",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_039.json",
+   "audio": "res://assets/music/bumbly_march.ogg",
+   "name": "Bumbly March",
+   "bpm": 120.0
+  },
+  {
+   "id": 40,
+   "chapter": 4,
+   "song": "bumbly_march",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_040.json",
+   "audio": "res://assets/music/bumbly_march.ogg",
+   "name": "Bumbly March",
+   "bpm": 120.0
+  },
+  {
+   "id": 41,
+   "chapter": 5,
+   "song": "tech_live",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_041.json",
+   "audio": "res://assets/music/tech_live.ogg",
+   "name": "Tech Live",
+   "bpm": 124.0
+  },
+  {
+   "id": 42,
+   "chapter": 5,
+   "song": "tech_live",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_042.json",
+   "audio": "res://assets/music/tech_live.ogg",
+   "name": "Tech Live",
+   "bpm": 124.0
+  },
+  {
+   "id": 43,
+   "chapter": 5,
+   "song": "tech_live",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_043.json",
+   "audio": "res://assets/music/tech_live.ogg",
+   "name": "Tech Live",
+   "bpm": 124.0
+  },
+  {
+   "id": 44,
+   "chapter": 5,
+   "song": "tech_live",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_044.json",
+   "audio": "res://assets/music/tech_live.ogg",
+   "name": "Tech Live",
+   "bpm": 124.0
+  },
+  {
+   "id": 45,
+   "chapter": 5,
+   "song": "bamboo_bounce",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_045.json",
+   "audio": "res://assets/music/bamboo_bounce.ogg",
+   "name": "Bamboo Bounce",
+   "bpm": 132.0
+  },
+  {
+   "id": 46,
+   "chapter": 5,
+   "song": "bamboo_bounce",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_046.json",
+   "audio": "res://assets/music/bamboo_bounce.ogg",
+   "name": "Bamboo Bounce",
+   "bpm": 132.0
+  },
+  {
+   "id": 47,
+   "chapter": 5,
+   "song": "bamboo_bounce",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_047.json",
+   "audio": "res://assets/music/bamboo_bounce.ogg",
+   "name": "Bamboo Bounce",
+   "bpm": 132.0
+  },
+  {
+   "id": 48,
+   "chapter": 5,
+   "song": "bamboo_bounce",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_048.json",
+   "audio": "res://assets/music/bamboo_bounce.ogg",
+   "name": "Bamboo Bounce",
+   "bpm": 132.0
+  },
+  {
+   "id": 49,
+   "chapter": 5,
+   "song": "eightbit_dungeon_boss",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_049.json",
+   "audio": "res://assets/music/eightbit_dungeon_boss.ogg",
+   "name": "8-Bit Dungeon Boss",
+   "bpm": 134.0
+  },
+  {
+   "id": 50,
+   "chapter": 5,
+   "song": "eightbit_dungeon_boss",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_050.json",
+   "audio": "res://assets/music/eightbit_dungeon_boss.ogg",
+   "name": "8-Bit Dungeon Boss",
+   "bpm": 134.0
+  },
+  {
+   "id": 51,
+   "chapter": 6,
+   "song": "eightbit_dungeon_boss",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_051.json",
+   "audio": "res://assets/music/eightbit_dungeon_boss.ogg",
+   "name": "8-Bit Dungeon Boss",
+   "bpm": 134.0
+  },
+  {
+   "id": 52,
+   "chapter": 6,
+   "song": "eightbit_dungeon_boss",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_052.json",
+   "audio": "res://assets/music/eightbit_dungeon_boss.ogg",
+   "name": "8-Bit Dungeon Boss",
+   "bpm": 134.0
+  },
+  {
+   "id": 53,
+   "chapter": 6,
+   "song": "celtic_impulse",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_053.json",
+   "audio": "res://assets/music/celtic_impulse.ogg",
+   "name": "Celtic Impulse",
+   "bpm": 144.0
+  },
+  {
+   "id": 54,
+   "chapter": 6,
+   "song": "celtic_impulse",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_054.json",
+   "audio": "res://assets/music/celtic_impulse.ogg",
+   "name": "Celtic Impulse",
+   "bpm": 144.0
+  },
+  {
+   "id": 55,
+   "chapter": 6,
+   "song": "celtic_impulse",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_055.json",
+   "audio": "res://assets/music/celtic_impulse.ogg",
+   "name": "Celtic Impulse",
+   "bpm": 144.0
+  },
+  {
+   "id": 56,
+   "chapter": 6,
+   "song": "celtic_impulse",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_056.json",
+   "audio": "res://assets/music/celtic_impulse.ogg",
+   "name": "Celtic Impulse",
+   "bpm": 144.0
+  },
+  {
+   "id": 57,
+   "chapter": 6,
+   "song": "pixel_peeker_polka",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_057.json",
+   "audio": "res://assets/music/pixel_peeker_polka.ogg",
+   "name": "Pixel Peeker Polka",
+   "bpm": 144.0
+  },
+  {
+   "id": 58,
+   "chapter": 6,
+   "song": "pixel_peeker_polka",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_058.json",
+   "audio": "res://assets/music/pixel_peeker_polka.ogg",
+   "name": "Pixel Peeker Polka",
+   "bpm": 144.0
+  },
+  {
+   "id": 59,
+   "chapter": 6,
+   "song": "pixel_peeker_polka",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_059.json",
+   "audio": "res://assets/music/pixel_peeker_polka.ogg",
+   "name": "Pixel Peeker Polka",
+   "bpm": 144.0
+  },
+  {
+   "id": 60,
+   "chapter": 6,
+   "song": "pixel_peeker_polka",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_060.json",
+   "audio": "res://assets/music/pixel_peeker_polka.ogg",
+   "name": "Pixel Peeker Polka",
+   "bpm": 144.0
+  },
+  {
+   "id": 61,
+   "chapter": 7,
+   "song": "lasso_lady",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_061.json",
+   "audio": "res://assets/music/lasso_lady.ogg",
+   "name": "Lasso Lady",
+   "bpm": 140.0
+  },
+  {
+   "id": 62,
+   "chapter": 7,
+   "song": "lasso_lady",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_062.json",
+   "audio": "res://assets/music/lasso_lady.ogg",
+   "name": "Lasso Lady",
+   "bpm": 140.0
+  },
+  {
+   "id": 63,
+   "chapter": 7,
+   "song": "lasso_lady",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_063.json",
+   "audio": "res://assets/music/lasso_lady.ogg",
+   "name": "Lasso Lady",
+   "bpm": 140.0
+  },
+  {
+   "id": 64,
+   "chapter": 7,
+   "song": "lasso_lady",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_064.json",
+   "audio": "res://assets/music/lasso_lady.ogg",
+   "name": "Lasso Lady",
+   "bpm": 140.0
+  },
+  {
+   "id": 65,
+   "chapter": 7,
+   "song": "jaunty_gumption",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_065.json",
+   "audio": "res://assets/music/jaunty_gumption.ogg",
+   "name": "Jaunty Gumption",
+   "bpm": 146.0
+  },
+  {
+   "id": 66,
+   "chapter": 7,
+   "song": "jaunty_gumption",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_066.json",
+   "audio": "res://assets/music/jaunty_gumption.ogg",
+   "name": "Jaunty Gumption",
+   "bpm": 146.0
+  },
+  {
+   "id": 67,
+   "chapter": 7,
+   "song": "jaunty_gumption",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_067.json",
+   "audio": "res://assets/music/jaunty_gumption.ogg",
+   "name": "Jaunty Gumption",
+   "bpm": 146.0
+  },
+  {
+   "id": 68,
+   "chapter": 7,
+   "song": "jaunty_gumption",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_068.json",
+   "audio": "res://assets/music/jaunty_gumption.ogg",
+   "name": "Jaunty Gumption",
+   "bpm": 146.0
+  },
+  {
+   "id": 69,
+   "chapter": 7,
+   "song": "cipher",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_069.json",
+   "audio": "res://assets/music/cipher.ogg",
+   "name": "Cipher",
+   "bpm": 150.0
+  },
+  {
+   "id": 70,
+   "chapter": 7,
+   "song": "cipher",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_070.json",
+   "audio": "res://assets/music/cipher.ogg",
+   "name": "Cipher",
+   "bpm": 150.0
+  },
+  {
+   "id": 71,
+   "chapter": 8,
+   "song": "cipher",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_071.json",
+   "audio": "res://assets/music/cipher.ogg",
+   "name": "Cipher",
+   "bpm": 150.0
+  },
+  {
+   "id": 72,
+   "chapter": 8,
+   "song": "cipher",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_072.json",
+   "audio": "res://assets/music/cipher.ogg",
+   "name": "Cipher",
+   "bpm": 150.0
+  },
+  {
+   "id": 73,
+   "chapter": 8,
+   "song": "turbo_taco",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_073.json",
+   "audio": "res://assets/music/turbo_taco.ogg",
+   "name": "Turbo Taco",
+   "bpm": 150.0
+  },
+  {
+   "id": 74,
+   "chapter": 8,
+   "song": "turbo_taco",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_074.json",
+   "audio": "res://assets/music/turbo_taco.ogg",
+   "name": "Turbo Taco",
+   "bpm": 150.0
+  },
+  {
+   "id": 75,
+   "chapter": 8,
+   "song": "turbo_taco",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_075.json",
+   "audio": "res://assets/music/turbo_taco.ogg",
+   "name": "Turbo Taco",
+   "bpm": 150.0
+  },
+  {
+   "id": 76,
+   "chapter": 8,
+   "song": "turbo_taco",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_076.json",
+   "audio": "res://assets/music/turbo_taco.ogg",
+   "name": "Turbo Taco",
+   "bpm": 150.0
+  },
+  {
+   "id": 77,
+   "chapter": 8,
+   "song": "encore_fireworks",
+   "difficulty": "easy",
+   "chart": "res://charts/lvl_077.json",
+   "audio": "res://assets/music/encore_fireworks.ogg",
+   "name": "Encore Fireworks",
+   "bpm": 160.0
+  },
+  {
+   "id": 78,
+   "chapter": 8,
+   "song": "encore_fireworks",
+   "difficulty": "normal",
+   "chart": "res://charts/lvl_078.json",
+   "audio": "res://assets/music/encore_fireworks.ogg",
+   "name": "Encore Fireworks",
+   "bpm": 160.0
+  },
+  {
+   "id": 79,
+   "chapter": 8,
+   "song": "encore_fireworks",
+   "difficulty": "hard",
+   "chart": "res://charts/lvl_079.json",
+   "audio": "res://assets/music/encore_fireworks.ogg",
+   "name": "Encore Fireworks",
+   "bpm": 160.0
+  },
+  {
+   "id": 80,
+   "chapter": 8,
+   "song": "encore_fireworks",
+   "difficulty": "oni",
+   "chart": "res://charts/lvl_080.json",
+   "audio": "res://assets/music/encore_fireworks.ogg",
+   "name": "Encore Fireworks",
+   "bpm": 160.0
+  }
+ ],
+ "chapters": [
+  {
+   "id": 1,
+   "name": "First Beat"
+  },
+  {
+   "id": 2,
+   "name": "Street Groove"
+  },
+  {
+   "id": 3,
+   "name": "Summer Fest"
+  },
+  {
+   "id": 4,
+   "name": "Neon Alley"
+  },
+  {
+   "id": 5,
+   "name": "World Drums"
+  },
+  {
+   "id": 6,
+   "name": "Final Showdown"
+  },
+  {
+   "id": 7,
+   "name": "Oni Island"
+  },
+  {
+   "id": 8,
+   "name": "Encore"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "lasso_lady",
+    "url": "https://opengameart.org/sites/default/files/lassolady_4.ogg",
+    "license": "CC0-1.0",
+    "author": "Various OpenGameArt artists",
+    "bpm": 140,
+    "duration_s": 73.72392290249434
+  },
+  {
+    "id": "chipscape",
+    "url": "https://opengameart.org/sites/default/files/chipscape.oggvorbis.ogg",
+    "license": "CC0-1.0",
+    "author": "OpenGameArt artist",
+    "bpm": 0,
+    "duration_s": 87.02839002267574
+  },
+  {
+    "id": "strut",
+    "url": "https://opengameart.org/sites/default/files/Strut.oggvorbis.ogg",
+    "license": "CC0-1.0",
+    "author": "OpenGameArt artist",
+    "bpm": 0,
+    "duration_s": 74.60571428571428
+  },
+  {
+    "id": "we_are_prophet",
+    "url": "https://opengameart.org/sites/default/files/bu-offensive-birds.mp3",
+    "license": "CC0-1.0",
+    "author": "TinyWorlds",
+    "bpm": 0,
+    "duration_s": 34.49575963718821
+  },
+  {
+    "id": "society_in_ruins",
+    "url": "https://opengameart.org/sites/default/files/Society%20in%20Ruins_0.mp3",
+    "license": "CC0-1.0",
+    "author": "Spring Spring",
+    "bpm": 0,
+    "duration_s": 90.09002267573696
+  },
+  {
+    "id": "dentaneosuchus_hunt",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dentaneosuchus%20Hunt.mp3",
+    "license": "CC-BY-4.0",
+    "author": "Kevin MacLeod (incompetech.com)",
+    "bpm": 114,
+    "duration_s": 100.0
+  },
+  {
+    "id": "your_call",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Your%20Call.mp3",
+    "license": "CC-BY-4.0",
+    "author": "Kevin MacLeod (incompetech.com)",
+    "bpm": 120,
+    "duration_s": 100.0
+  },
+  {
+    "id": "celtic_impulse",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Celtic%20Impulse.mp3",
+    "license": "CC-BY-4.0",
+    "author": "Kevin MacLeod (incompetech.com)",
+    "bpm": 144,
+    "duration_s": 100.0
+  },
+  {
+    "id": "bumbly_march",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bumbly%20March.mp3",
+    "license": "CC-BY-4.0",
+    "author": "Kevin MacLeod (incompetech.com)",
+    "bpm": 120,
+    "duration_s": 58.435918367346936
+  },
+  {
+    "id": "tech_live",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tech%20Live.mp3",
+    "license": "CC-BY-4.0",
+    "author": "Kevin MacLeod (incompetech.com)",
+    "bpm": 124,
+    "duration_s": 100.0
+  },
+  {
+    "id": "jaunty_gumption",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jaunty%20Gumption.mp3",
+    "license": "CC-BY-4.0",
+    "author": "Kevin MacLeod (incompetech.com)",
+    "bpm": 146,
+    "duration_s": 100.0
+  },
+  {
+    "id": "eightbit_dungeon_boss",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/8bit%20Dungeon%20Boss.mp3",
+    "license": "CC-BY-4.0",
+    "author": "Kevin MacLeod (incompetech.com)",
+    "bpm": 134,
+    "duration_s": 100.0
+  },
+  {
+    "id": "cipher",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher2.mp3",
+    "license": "CC-BY-4.0",
+    "author": "Kevin MacLeod (incompetech.com)",
+    "bpm": 150,
+    "duration_s": 100.0
+  },
+  {
+    "id": "pixel_peeker_polka",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pixel%20Peeker%20Polka%20-%20faster.mp3",
+    "license": "CC-BY-4.0",
+    "author": "Kevin MacLeod (incompetech.com)",
+    "bpm": 144,
+    "duration_s": 100.0
+  },
+  {
+    "id": "tutorial_breeze",
+    "url": "",
+    "license": "CC0-1.0",
+    "author": "cykagent (procedural)",
+    "bpm": 100,
+    "duration_s": 96.0
+  },
+  {
+    "id": "pixel_parade",
+    "url": "",
+    "license": "CC0-1.0",
+    "author": "cykagent (procedural)",
+    "bpm": 120,
+    "duration_s": 88.0
+  },
+  {
+    "id": "neon_noodle",
+    "url": "",
+    "license": "CC0-1.0",
+    "author": "cykagent (procedural)",
+    "bpm": 128,
+    "duration_s": 90.0
+  },
+  {
+    "id": "bamboo_bounce",
+    "url": "",
+    "license": "CC0-1.0",
+    "author": "cykagent (procedural)",
+    "bpm": 132,
+    "duration_s": 87.27272108843538
+  },
+  {
+    "id": "turbo_taco",
+    "url": "",
+    "license": "CC0-1.0",
+    "author": "cykagent (procedural)",
+    "bpm": 150,
+    "duration_s": 83.2
+  },
+  {
+    "id": "encore_fireworks",
+    "url": "",
+    "license": "CC0-1.0",
+    "author": "cykagent (procedural)",
+    "bpm": 160,
+    "duration_s": 84.0
+  }
+]

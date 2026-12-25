@@ -1,0 +1,102 @@
+{
+  "bamboo_bounce": {
+    "bpm": 132.0,
+    "phase_s": 0.4063,
+    "bpm_src": "meta"
+  },
+  "bumbly_march": {
+    "bpm": 120.0,
+    "phase_s": 0.2322,
+    "bpm_src": "meta"
+  },
+  "celtic_impulse": {
+    "bpm": 144.0,
+    "phase_s": 0.4053,
+    "bpm_src": "meta"
+  },
+  "chipscape": {
+    "bpm": 178.21,
+    "phase_s": 0.058,
+    "bpm_src": "detect"
+  },
+  "cipher": {
+    "bpm": 150.0,
+    "phase_s": 0.3831,
+    "bpm_src": "meta"
+  },
+  "dentaneosuchus_hunt": {
+    "bpm": 114.0,
+    "phase_s": 0.1173,
+    "bpm_src": "meta"
+  },
+  "eightbit_dungeon_boss": {
+    "bpm": 134.0,
+    "phase_s": 0.4267,
+    "bpm_src": "meta"
+  },
+  "encore_fireworks": {
+    "bpm": 160.0,
+    "phase_s": 0.3367,
+    "bpm_src": "meta"
+  },
+  "jaunty_gumption": {
+    "bpm": 146.0,
+    "phase_s": 0.3947,
+    "bpm_src": "meta"
+  },
+  "lasso_lady": {
+    "bpm": 140.0,
+    "phase_s": 0.2902,
+    "bpm_src": "meta"
+  },
+  "neon_noodle": {
+    "bpm": 128.0,
+    "phase_s": 0.4296,
+    "bpm_src": "meta"
+  },
+  "pixel_parade": {
+    "bpm": 120.0,
+    "phase_s": 0.4528,
+    "bpm_src": "meta"
+  },
+  "pixel_peeker_polka": {
+    "bpm": 144.0,
+    "phase_s": 0.3947,
+    "bpm_src": "meta"
+  },
+  "society_in_ruins": {
+    "bpm": 95.7,
+    "phase_s": 0.2786,
+    "bpm_src": "detect"
+  },
+  "strut": {
+    "bpm": 103.36,
+    "phase_s": 0.058,
+    "bpm_src": "detect"
+  },
+  "tech_live": {
+    "bpm": 124.0,
+    "phase_s": 0.4644,
+    "bpm_src": "meta"
+  },
+  "turbo_taco": {
+    "bpm": 150.0,
+    "phase_s": 0.3599,
+    "bpm_src": "meta"
+  },
+  "tutorial_breeze": {
+    "bpm": 100.0,
+    "phase_s": 0.5573,
+    "bpm_src": "meta"
+  },
+  "we_are_prophet": {
+    "bpm": 166.71,
+    "phase_s": 0.0116,
+    "bpm_src": "detect"
+  },
+  "your_call": {
+    "bpm": 120.0,
+    "phase_s": 0.4876,
+    "bpm_src": "meta"
+  }
+}
