@@ -143,4 +143,29 @@ func _run() -> void:
 	_expect(not e.is_cleared(), "all miss -> not cleared")
 	_expect(e.stars() == 0, "all miss -> 0 stars")
 	_expect(e.rank() == "D", "all miss -> rank D")
+
+	# --- configurable judgment windows (configure_windows) ---
+	# Taiko preset 30/65/110 ms is tighter than the 45/90/135 default. We use
+	# values clearly inside/outside the custom window (not exact boundaries,
+	# which are ULP-sensitive) that also differ from the default's verdict.
+	e = JudgmentEngine.new()
+	e.setup(_mk_chart([{"t": 1.0, "type": "don"}]))
+	e.configure_windows(0.030, 0.065, 0.110)
+	e.start()
+	_expect(e.hit("don", 1.0) == JudgmentEngine.GRADE_PERFECT,
+		"custom window: on-time hit is perfect")
+	# +40ms -> GREAT under custom (perfect=30ms); would be PERFECT at 45ms default.
+	e = JudgmentEngine.new()
+	e.setup(_mk_chart([{"t": 1.0, "type": "don"}]))
+	e.configure_windows(0.030, 0.065, 0.110)
+	e.start()
+	_expect(e.hit("don", 1.0 + 0.040) == JudgmentEngine.GRADE_GREAT,
+		"custom window: +40ms is great (default would be perfect)")
+	# +120ms -> whiff under custom (good=110ms); would be GOOD at 135ms default.
+	e = JudgmentEngine.new()
+	e.setup(_mk_chart([{"t": 1.0, "type": "don"}]))
+	e.configure_windows(0.030, 0.065, 0.110)
+	e.start()
+	_expect(e.hit("don", 1.0 + 0.120) == -1,
+		"custom window: +120ms whiffs (default would be good)")
 	run_done = true

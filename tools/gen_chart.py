@@ -10,6 +10,7 @@ Deterministic: seeded per (song, difficulty). Notes land on the beat grid
 import json
 import os
 import sys
+import zlib
 
 PROJ = r"C:\Users\chunyin.kung\projects\010-drum"
 CHARTS = os.path.join(PROJ, "charts")
@@ -73,14 +74,18 @@ def gen_notes(bpm: float, phase: float, duration: float, diff: str,
         else:  # oni
             slots = [0.0, 0.25, 0.5, 0.75, 1.5, 2.0, 2.25, 2.5, 3.0, 3.5]
         slots = sorted(set(slots))
-        # roll placement (replaces the back half of the bar)
+        # roll placement (replaces the back half of the bar).
+        # dur is 2 beats minus a 60ms guard so the roll ends strictly before
+        # the next bar's first note (design rule: no graded note may share
+        # judgment with a roll; the engine consumes boundary taps as roll hits).
+        roll_dur = 2 * beat - 0.06
         roll = None
         if diff == "normal" and (b - start_bar) % 8 == 7:
-            roll = (2.0, 2 * beat, 6)
+            roll = (2.0, roll_dur, 6)
         elif diff == "hard" and (b - start_bar) % 4 == 3:
-            roll = (2.0, 2 * beat, 8)
+            roll = (2.0, roll_dur, 8)
         elif diff == "oni" and (b - start_bar) % 2 == 1:
-            roll = (2.0, 2 * beat, 10)
+            roll = (2.0, roll_dur, 10)
         if roll:
             slots = [s for s in slots if s < 2.0]
         # big note on phrase-final bar beat 1
@@ -142,7 +147,7 @@ def main() -> int:
         dur = info["duration_s"]
         for di, diff in enumerate(DIFFS):
             lid += 1
-            seed = hash((sid, diff)) & 0x7FFFFFFF
+            seed = zlib.crc32(("%s|%s" % (sid, diff)).encode()) & 0x7FFFFFFF
             notes = gen_notes(bpm, phase, dur, diff, seed)
             chart = {
                 "song_id": sid,

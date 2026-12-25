@@ -8,6 +8,16 @@ const WINDOW_GREAT := 0.090
 const WINDOW_GOOD := 0.135
 const BIG_CHORD_WINDOW := 0.060  # second finger must land within this of first
 
+## Active judgment windows (seconds), configurable per instance via
+## configure_windows(). They default to the constants above.
+## NOTE: the design doc (artifacts/010-drum-design/gameplay.md) specified
+## 30/65/110 ms; the shipped default is the more forgiving 45/90/135 ms for
+## casual mobile play. The design value is offered as the "Taiko" preset in
+## Settings. See README "Design vs implementation".
+var window_perfect := WINDOW_PERFECT
+var window_great := WINDOW_GREAT
+var window_good := WINDOW_GOOD
+
 const GRADE_PERFECT := 0
 const GRADE_GREAT := 1
 const GRADE_GOOD := 2
@@ -76,6 +86,14 @@ func setup(p_chart: ChartData, p_single_tap: bool = true) -> void:
 			_roll_hits_left.append(0)
 
 
+## Set the judgment windows in seconds (perfect < great < good). Called by the
+## controller from SaveManager settings; defaults to the WINDOW_* constants.
+func configure_windows(perfect: float, great: float, good: float) -> void:
+	window_perfect = perfect
+	window_great = great
+	window_good = good
+
+
 func start() -> void:
 	state = State.PLAYING
 
@@ -131,7 +149,7 @@ func hit(side: String, t: float) -> int:
 		if not side_ok:
 			continue
 		var dt := absf(float(n["t"]) - t)
-		if dt <= WINDOW_GOOD and dt < best_dt:
+		if dt <= window_good and dt < best_dt:
 			best_dt = dt
 			best_i = i
 	if best_i < 0:
@@ -172,9 +190,9 @@ func hit(side: String, t: float) -> int:
 
 
 func _grade_for_dt(dt: float) -> int:
-	if dt <= WINDOW_PERFECT:
+	if dt <= window_perfect:
 		return GRADE_PERFECT
-	if dt <= WINDOW_GREAT:
+	if dt <= window_great:
 		return GRADE_GREAT
 	return GRADE_GOOD
 
@@ -209,7 +227,7 @@ func update(t: float) -> int:
 		var n: Dictionary = chart.notes[idx]
 		var pb: Dictionary = _pending_big[idx]
 		if t > float(pb["first_t"]) + BIG_CHORD_WINDOW \
-				or t > float(n["t"]) + WINDOW_GOOD:
+				or t > float(n["t"]) + window_good:
 			_pending_big.erase(idx)
 			if _note_state[idx] == 0:
 				# single-touch cap: Good, combo preserved (not reset)
@@ -227,7 +245,7 @@ func update(t: float) -> int:
 				_note_state[i] = 1  # roll ended; unfilled hits = fewer points, no penalty
 				_advance_head()
 			continue
-		if t > float(n["t"]) + WINDOW_GOOD:
+		if t > float(n["t"]) + window_good:
 			_note_state[i] = 2
 			counts[GRADE_MISS] += 1
 			combo = 0

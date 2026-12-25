@@ -53,6 +53,9 @@ func _ready_after_args() -> void:
 		return
 	engine = JudgmentEngine.new()
 	engine.setup(chart, SaveManager.get_big_note_single_tap())
+	var w: Dictionary = SaveManager.get_judgment_windows_ms()
+	engine.configure_windows(w["perfect"] / 1000.0, w["great"] / 1000.0,
+		w["good"] / 1000.0)
 	view.engine = engine
 	if not music.play_music(str(entry["audio"])):
 		_go_menu()

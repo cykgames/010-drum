@@ -84,15 +84,15 @@ func _on_songs() -> void:
 
 
 func _build_settings() -> void:
-	var y := 710.0
+	var y := 698.0
 	var lbl := Label.new()
 	lbl.text = "Audio offset: %d ms" % int(SaveManager.get_audio_offset_ms())
 	lbl.position = Vector2(70, y)
-	lbl.add_theme_font_size_override("font_size", 24)
+	lbl.add_theme_font_size_override("font_size", 22)
 	add_child(lbl)
 	var slider := HSlider.new()
-	slider.position = Vector2(70, y + 34)
-	slider.size = Vector2(400, 40)
+	slider.position = Vector2(70, y + 28)
+	slider.size = Vector2(400, 34)
 	slider.min_value = -200
 	slider.max_value = 200
 	slider.step = 5
@@ -101,22 +101,51 @@ func _build_settings() -> void:
 		SaveManager.set_audio_offset_ms(v)
 		lbl.text = "Audio offset: %d ms" % int(v))
 	add_child(slider)
-	y += 100.0
+	y += 76.0
 	var tap := CheckButton.new()
 	tap.text = "Big note: single tap OK"
 	tap.position = Vector2(70, y)
-	tap.add_theme_font_size_override("font_size", 24)
+	tap.add_theme_font_size_override("font_size", 22)
 	tap.button_pressed = SaveManager.get_big_note_single_tap()
 	tap.toggled.connect(func(p: bool) -> void:
 		SaveManager.set_big_note_single_tap(p))
 	add_child(tap)
+	y += 50.0
+	var jw_lbl := Label.new()
+	jw_lbl.text = "Judgment window"
+	jw_lbl.position = Vector2(70, y)
+	jw_lbl.add_theme_font_size_override("font_size", 22)
+	add_child(jw_lbl)
+	var jw := OptionButton.new()
+	jw.position = Vector2(70, y + 28)
+	jw.size = Vector2(400, 40)
+	jw.add_theme_font_size_override("font_size", 20)
+	# presets: [label, perfect_ms, great_ms, good_ms]
+	var presets := [
+		["Taiko  30 / 65 / 110 ms", 30, 65, 110],
+		["Standard  45 / 90 / 135 ms", 45, 90, 135],
+		["Relaxed  60 / 120 / 180 ms", 60, 120, 180],
+	]
+	var cur: Dictionary = SaveManager.get_judgment_windows_ms()
+	var sel := 1  # default = Standard
+	for i in presets.size():
+		var p: Array = presets[i]
+		jw.add_item(str(p[0]), i)
+		if int(cur["perfect"]) == int(p[1]) and int(cur["great"]) == int(p[2]) \
+				and int(cur["good"]) == int(p[3]):
+			sel = i
+	jw.select(sel)
+	jw.item_selected.connect(func(idx: int) -> void:
+		var p: Array = presets[idx]
+		SaveManager.set_judgment_windows_ms(int(p[1]), int(p[2]), int(p[3])))
+	add_child(jw)
 
 
 func _build_credits() -> void:
 	var lbl := Label.new()
 	lbl.text = "Music: CC0 / CC-BY (see CREDITS.md)\nEngine: Godot 4.7  ·  Author: cykagent"
-	lbl.position = Vector2(0, 900)
-	lbl.size = Vector2(540, 56)
+	lbl.position = Vector2(0, 908)
+	lbl.size = Vector2(540, 50)
 	lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	lbl.add_theme_font_size_override("font_size", 18)
 	lbl.add_theme_color_override("font_color", Color(1, 1, 1, 0.5))

@@ -39,6 +39,25 @@ func set_big_note_single_tap(v: bool) -> void:
 	save_settings()
 
 
+## Judgment windows in milliseconds (perfect/great/good). Configurable at
+## runtime; defaults match JudgmentEngine's shipped constants (45/90/135 ms,
+## the forgiving mobile default). The design doc specified 30/65/110 ms,
+## offered in-game as the "Taiko" preset. See README "Design vs implementation".
+func get_judgment_windows_ms() -> Dictionary:
+	return {
+		"perfect": int(settings.get_value("gameplay", "window_perfect_ms", 45)),
+		"great": int(settings.get_value("gameplay", "window_great_ms", 90)),
+		"good": int(settings.get_value("gameplay", "window_good_ms", 135)),
+	}
+
+
+func set_judgment_windows_ms(perfect: int, great: int, good: int) -> void:
+	settings.set_value("gameplay", "window_perfect_ms", perfect)
+	settings.set_value("gameplay", "window_great_ms", great)
+	settings.set_value("gameplay", "window_good_ms", good)
+	save_settings()
+
+
 func load_progress() -> void:
 	unlock = UnlockManager.new()
 	if not FileAccess.file_exists(PROGRESS_PATH):
