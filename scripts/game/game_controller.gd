@@ -215,6 +215,8 @@ func _update_hud() -> void:
 func _on_hit(side: String) -> void:
 	if paused or ended or engine == null:
 		return
+	# pad feedback on EVERY tap, even whiffs
+	view.pad_tap_fx(side)
 	var st := music.position() + chart.offset_ms / 1000.0
 	var grade := engine.hit(side, st)
 	if grade == -2:

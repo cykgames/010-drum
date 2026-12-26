@@ -55,6 +55,14 @@ func add_fx(kind: String, x: float, y: float, dur: float, color: Color, text := 
 		fx_list.pop_front()
 
 
+## Always-on pad feedback: fires on EVERY tap, hit or whiff.
+func pad_tap_fx(side: String) -> void:
+	pad_flash[side] = now
+	var cx := 135.0 if side == "don" else 405.0
+	add_fx("padring", cx, 840.0, 0.25,
+		COL_DON if side == "don" else COL_KA)
+
+
 func hit_fx(grade: int, side: String, big: bool) -> void:
 	var col := COL_PERFECT if grade == JudgmentEngine.GRADE_PERFECT else (
 		COL_GREAT if grade == JudgmentEngine.GRADE_GREAT else COL_GOOD)
@@ -205,3 +213,7 @@ func _draw_fx() -> void:
 				draw_string(ThemeDB.fallback_font, Vector2(f["x"] - 70, y),
 					f["text"], HORIZONTAL_ALIGNMENT_LEFT, -1, 34,
 					Color(f["color"].r, f["color"].g, f["color"].b, alpha))
+			"padring":
+				var pr: float = 60.0 + 55.0 * k
+				draw_arc(Vector2(f["x"], f["y"]), pr, 0, TAU, 40,
+					Color(f["color"].r, f["color"].g, f["color"].b, 0.8 * (1.0 - k)), 5.0)
